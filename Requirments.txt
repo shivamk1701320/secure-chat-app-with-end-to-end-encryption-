@@ -1,0 +1,11 @@
+python -m venv venv
+set-executionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+.\venv\Scripts\activate
+pip install cryptography customtkinter
+pip install playsound
+pip install pygame
+python server.py
+Terminal > New Terminal
+python Client.py
+Terminal > New Terminal
+python Client.py
